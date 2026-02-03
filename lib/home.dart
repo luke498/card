@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/card1.dart';
+import 'package:flutter_application_1/card2.dart';
+import 'package:flutter_application_1/card3.dart';
 
 class Home extends StatefulWidget {
   const Home({super.key});
@@ -13,8 +15,8 @@ class _HomeState extends State<Home> {
 
   static List<Widget> pages = <Widget>[
     Card1(),
-    Container(color: Colors.green),
-    Container(color: Colors.blue),
+    Card2(),
+    Card3(),
   ];
 
   void _onItemTapped(int index) {
